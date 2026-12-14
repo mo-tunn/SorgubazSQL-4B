@@ -3,6 +3,8 @@
 
 # Sorgubaz SQL 4B
 
+<p align="center"><a href="https://huggingface.co/spaces/mo-tunn/sorgubazsql-demo"><strong>🚀 Canlı demoyu dene · Hugging Face ZeroGPU</strong></a><br>Türkçe bir soru sor; üretilen SQL’i ve çalıştırma sonucunu gör.</p>
+
 Sorgubaz SQL 4B, Türkçe doğal dil sorusunu ve veritabanı şemasını kullanarak SQLite sorgusu üretir. Örneğin kullanıcı “Her şehirde kaç sipariş var?” diye sorduğunda model, şemadaki tablo ve sütun adlarını kullanarak çalıştırılabilecek bir sorgu yazar. Çıktı, `<sql> ... </sql>` etiketleri arasında tek bir sorgudur.
 
 Modeli, SQL yazmayı bilmeyen kullanıcıların veritabanına Türkçe soru sorabilmesi ve kurumların soru ile şema bilgilerini kendi ortamında tutabilmesi için geliştirdik. Çıkarım, uygun donanım ve yerelde hazır model dosyalarıyla harici bir LLM API’sine ihtiyaç duymadan yapılabilir. Bu depodaki ağırlık dosyası **nihai Karma SFT LoRA adaptörüdür** ve sabitlenmiş Qwen3.5-4B temel modeliyle birlikte kullanılır.
