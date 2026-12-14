@@ -1,20 +1,3 @@
----
-language:
-- tr
-library_name: peft
-base_model: Qwen/Qwen3.5-4B
-base_model_relation: adapter
-pipeline_tag: text-generation
-tags:
-- text-to-sql
-- sqlite
-- turkish
-- lora
-- qlora
-- grpo
-datasets:
-- metunlp/birdturk
----
 
 <p align="center"><img src="assets/sorgubaz-logo.png" alt="Sorgubaz SQL 4B proje amblemi" width="156"></p>
 
