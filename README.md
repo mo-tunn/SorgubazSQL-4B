@@ -7,18 +7,6 @@ Sorgubaz SQL 4B, Türkçe doğal dil sorusunu ve veritabanı şemasını kullana
 
 Modeli, SQL yazmayı bilmeyen kullanıcıların veritabanına Türkçe soru sorabilmesi ve kurumların soru ile şema bilgilerini kendi ortamında tutabilmesi için geliştirdik. Çıkarım, uygun donanım ve yerelde hazır model dosyalarıyla harici bir LLM API’sine ihtiyaç duymadan yapılabilir. Bu depodaki ağırlık dosyası **nihai Karma SFT LoRA adaptörüdür** ve sabitlenmiş Qwen3.5-4B temel modeliyle birlikte kullanılır.
 
-## Yayımlanan adaptörün geliştirme sonuçları
-
-| Veri kümesi | Sonuç eşleşmesi | Çalıştırılabilir SQL |
-| --- | ---: | ---: |
-| TURSpider dev · Strict EX | **%61,61 (637/1.034)** | %95,16 (984/1.034) |
-| TURSpider dev · Order-aware EX | %62,67 (648/1.034) | %95,16 (984/1.034) |
-| BIRDTurk dev · EX, ek veritabanı bağlamıyla | **%36,60 (560/1.530)** | %85,62 (1.310/1.530) |
-
-**Strict EX**, aday sorguyla referans sorgunun döndürdüğü satır listelerini sıra ve tekrar sayıları dâhil karşılaştırır. **Order-aware EX**, referans sorgu `ORDER BY` içerdiğinde sırayı denetler. Diğer durumlarda satırların ve tekrar sayılarının eşleşmesi yeterlidir. **Çalıştırılabilir SQL**, belirlenen süre ve satır sınırları içinde hatasız çalışan sorguların oranıdır. Yanlış sonuç döndüren bir sorgu da bu orana dâhil olabilir. **BIRDTurk EX** için satır kümelerinin eşitliği kullanılır.
-
-BIRDTurk’te standart girdi Türkçe soru, şema ve veri kümesinin kanıt alanını içerir. Nihai koşuda bunlara yabancı anahtarlar ve örnek değerler eklendi. Aynı GRPO 631 ağırlıklarında ek bağlamla EX %26,86’dan %31,57’ye çıktı. Nihai modelin %36,60’lık sonucu, eğitim ve girdi bağlamının birlikte değiştiği koşuya aittir. BIRDTurk’teki 1.534 geliştirme sorusundan, referans sorgusu yürütme sınırlarını aşan dört soru kapsam dışında kaldı.
-
 ## Sunumdaki benchmark karşılaştırmaları
 
 Bu iki slayt **TURSpider dev** üzerindeki 1.034 soruyu ve 20 veritabanını kullanır. Slaytlardaki Sorgubaz sütunu **GRPO 2.151 checkpoint’inin %62,48 Strict EX** sonucunu gösterir. Depoda yayımlanan nihai Karma SFT adaptörünün ayrı sonucu **%61,61**’dir. Her iki grafikte açık sütun çalıştırılabilir SQL’i, koyu sütun Strict EX’i gösterir.
