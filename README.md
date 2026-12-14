@@ -3,7 +3,7 @@
 
 # Sorgubaz SQL 4B
 
-<p align="center"><a href="https://huggingface.co/spaces/mo-tunn/sorgubazsql-demo"><strong>🚀 Canlı demoyu dene · Hugging Face ZeroGPU</strong></a><br>Türkçe bir soru sor; üretilen SQL’i ve çalıştırma sonucunu gör.</p>
+<p align="center"><a href="https://huggingface.co/spaces/mo-tunn/sorgubazsql-demo"><strong> Canlı demoyu dene · Hugging Face ZeroGPU</strong></a><br>Türkçe bir soru sor; üretilen SQL’i ve çalıştırma sonucunu gör.</p>
 
 Sorgubaz SQL 4B, Türkçe doğal dil sorusunu ve veritabanı şemasını kullanarak SQLite sorgusu üretir. Örneğin kullanıcı “Her şehirde kaç sipariş var?” diye sorduğunda model, şemadaki tablo ve sütun adlarını kullanarak çalıştırılabilecek bir sorgu yazar. Çıktı, `<sql> ... </sql>` etiketleri arasında tek bir sorgudur.
 
