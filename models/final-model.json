@@ -1,0 +1,26 @@
+{
+  "base_model": "Qwen/Qwen3.5-4B",
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "inference_quantization": "NF4 double quant",
+  "adapter_dir": ".",
+  "adapter_sha256": "978f65d7bcfa56cf858f9f2301d32b1210f1842dbf28594f723f3a37abbbd344",
+  "initial_grpo_step": 2151,
+  "sft_optimizer_steps": 800,
+  "sft_examples": {
+    "turspider": 1600,
+    "birdturk": 1600
+  },
+  "verified_results": "results/final/verified_results.json",
+  "turspider_strict_dev": {
+    "correct": 637,
+    "rows": 1034,
+    "ex_pct": 61.61,
+    "prompt": "original TURSpider"
+  },
+  "birdturk_strict_dev": {
+    "correct": 560,
+    "rows": 1530,
+    "ex_pct": 36.6,
+    "prompt": "BIRDTurk evidence and grounding"
+  }
+}

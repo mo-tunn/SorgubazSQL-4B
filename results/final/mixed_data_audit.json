@@ -1,0 +1,31 @@
+{
+  "train_rows": 3200,
+  "holdout_rows": 256,
+  "optimizer_steps": 800,
+  "train_by_source": {
+    "birdturk": 1600,
+    "turspider": 1600
+  },
+  "holdout_by_source": {
+    "turspider": 128,
+    "birdturk": 128
+  },
+  "train_databases": {
+    "turspider": 137,
+    "birdturk": 37
+  },
+  "holdout_databases": [
+    "atis",
+    "eserler_donguleri",
+    "film",
+    "gemi_g\u00f6revi",
+    "icfp_1",
+    "kiralama_i\u00e7in_\u00fcr\u00fcnler",
+    "olimpiyatlar",
+    "program_pay\u0131",
+    "video_oyunlar",
+    "\u00fcniversite_2"
+  ],
+  "max_train_tokens": 5029,
+  "learning_rate": 8e-06
+}

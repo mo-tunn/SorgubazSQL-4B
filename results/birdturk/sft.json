@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B Base SFT NF4",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 383,
+  "ex_pct": 25.03,
+  "valid_sql_pct": 69.93,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 293,
+      "ex_pct": 31.74,
+      "valid_sql_pct": 77.36
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 70,
+      "ex_pct": 15.12,
+      "valid_sql_pct": 58.53
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 20,
+      "ex_pct": 13.89,
+      "valid_sql_pct": 59.03
+    }
+  }
+}

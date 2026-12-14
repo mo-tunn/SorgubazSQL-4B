@@ -1,0 +1,72 @@
+{
+  "model": "anthropic/claude-sonnet-5@default",
+  "slug": "kaggle__anthropic__claude-sonnet-5__default",
+  "generated_at": "2026-12-10T01:12:44.646171+00:00",
+  "protocol": "strict TURSpider dev (1034) | exact row-set EX | DQS_DML off | SQLite 5s/100k",
+  "rows": 1034,
+  "strict_ex_pct": 67.21,
+  "order_aware_ex_pct": 68.57,
+  "valid_sql_pct": 99.52,
+  "format_pct": 100.0,
+  "lenient_ex_pct": 67.21,
+  "lenient_order_aware_pct": 68.57,
+  "lenient_rows_used": 0,
+  "correct": 695,
+  "order_aware": 709,
+  "valid": 1029,
+  "api_failures": 0,
+  "mean_completion_tokens": 107.3,
+  "total_prompt_tokens": 938936,
+  "total_completion_tokens": 110898,
+  "mean_latency_s": 7.18,
+  "p90_latency_s": 7.9716,
+  "errors": {
+    "schema_linking": 4,
+    "sqlite_execution": 1
+  },
+  "difficulty": {
+    "easy": {
+      "rows": 248,
+      "correct": 207,
+      "correct_pct": 83.47,
+      "valid": 248,
+      "order_aware": 208
+    },
+    "medium": {
+      "rows": 446,
+      "correct": 301,
+      "correct_pct": 67.49,
+      "valid": 443,
+      "order_aware": 307
+    },
+    "hard": {
+      "rows": 174,
+      "correct": 113,
+      "correct_pct": 64.94,
+      "valid": 172,
+      "order_aware": 119
+    },
+    "extra": {
+      "rows": 166,
+      "correct": 74,
+      "correct_pct": 44.58,
+      "valid": 166,
+      "order_aware": 75
+    }
+  },
+  "config": {
+    "model": "anthropic/claude-sonnet-5@default",
+    "provider": "kaggle",
+    "api_url": "https://mp-staging.kaggle.net/models/openapi/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "reasoning": null,
+    "concurrency": 6,
+    "timeout": 300.0,
+    "retries": 6,
+    "dataset": "dev.json",
+    "dev_sha256": "22bdbd2397d196fd3a209e6f6ae077198ca403d7986ae89debe3c314295a0090",
+    "prompt_sha256": "7a3c81ea3ff0b1a2a4e76050b69d720929684301f9216dd0ae457ae36125f126",
+    "started_at": "2026-12-10T00:51:57.976919+00:00"
+  }
+}

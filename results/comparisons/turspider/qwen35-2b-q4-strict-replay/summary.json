@@ -1,0 +1,66 @@
+{
+  "model": "Qwen3.5-2B Q4_K_M",
+  "new_generations": 0,
+  "protocol": "finalized strict dev, read-only SQLite with DQS_DML disabled",
+  "sqlite_version": "3.45.3",
+  "archive_sha256": "5e49858fb6a9d185c99dc888d0d9307f79e959feeaf9e656fc91209b6fe1dc31",
+  "dev_sha256": "22bdbd2397d196fd3a209e6f6ae077198ca403d7986ae89debe3c314295a0090",
+  "historical_correct": 260,
+  "metrics": {
+    "rows": 1034,
+    "correct": 251,
+    "valid": 646,
+    "order_aware": 261,
+    "current_extractor_correct": 251,
+    "extraction_changed": 0,
+    "gained": 0,
+    "lost": 9,
+    "gold_sql_changed": 215
+  },
+  "difficulty": {
+    "easy": {
+      "rows": 248,
+      "correct": 110,
+      "valid": 201,
+      "order_aware": 113,
+      "current_extractor_correct": 110,
+      "extraction_changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "gold_sql_changed": 69
+    },
+    "medium": {
+      "rows": 446,
+      "correct": 98,
+      "valid": 291,
+      "order_aware": 105,
+      "current_extractor_correct": 98,
+      "extraction_changed": 0,
+      "gained": 0,
+      "lost": 4,
+      "gold_sql_changed": 91
+    },
+    "hard": {
+      "rows": 174,
+      "correct": 28,
+      "valid": 87,
+      "order_aware": 28,
+      "current_extractor_correct": 28,
+      "extraction_changed": 0,
+      "gained": 0,
+      "lost": 5,
+      "gold_sql_changed": 29
+    },
+    "extra": {
+      "rows": 166,
+      "correct": 15,
+      "valid": 67,
+      "order_aware": 15,
+      "current_extractor_correct": 15,
+      "extraction_changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "gold_sql_changed": 26
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "grpo2151": {
+    "all": {
+      "rows": 1034,
+      "reference_correct": 646,
+      "new_correct": 637,
+      "gains": 61,
+      "losses": 70
+    },
+    "easy": {
+      "rows": 248,
+      "reference_correct": 204,
+      "new_correct": 203,
+      "gains": 6,
+      "losses": 7
+    },
+    "medium": {
+      "rows": 446,
+      "reference_correct": 293,
+      "new_correct": 291,
+      "gains": 32,
+      "losses": 34
+    },
+    "hard": {
+      "rows": 174,
+      "reference_correct": 88,
+      "new_correct": 85,
+      "gains": 8,
+      "losses": 11
+    },
+    "extra": {
+      "rows": 166,
+      "reference_correct": 61,
+      "new_correct": 58,
+      "gains": 15,
+      "losses": 18
+    }
+  },
+  "mixed631": {
+    "all": {
+      "rows": 1034,
+      "reference_correct": 620,
+      "new_correct": 637,
+      "gains": 21,
+      "losses": 4
+    },
+    "easy": {
+      "rows": 248,
+      "reference_correct": 204,
+      "new_correct": 203,
+      "gains": 0,
+      "losses": 1
+    },
+    "medium": {
+      "rows": 446,
+      "reference_correct": 280,
+      "new_correct": 291,
+      "gains": 12,
+      "losses": 1
+    },
+    "hard": {
+      "rows": 174,
+      "reference_correct": 81,
+      "new_correct": 85,
+      "gains": 4,
+      "losses": 0
+    },
+    "extra": {
+      "rows": 166,
+      "reference_correct": 55,
+      "new_correct": 58,
+      "gains": 5,
+      "losses": 2
+    }
+  }
+}

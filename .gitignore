@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/upstream/
+data/turspider_databases/
+data/turspider_strict_final/
+outputs/

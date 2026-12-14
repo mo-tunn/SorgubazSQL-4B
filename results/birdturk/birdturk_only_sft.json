@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B BIRDTurk SFT NF4 + grounding",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 603,
+  "ex_pct": 39.41,
+  "valid_sql_pct": 87.84,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 428,
+      "ex_pct": 46.37,
+      "valid_sql_pct": 90.14
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 138,
+      "ex_pct": 29.81,
+      "valid_sql_pct": 85.1
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 37,
+      "ex_pct": 25.69,
+      "valid_sql_pct": 81.94
+    }
+  }
+}

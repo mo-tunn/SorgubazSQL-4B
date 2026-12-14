@@ -1,0 +1,35 @@
+{
+  "rows": 1034,
+  "correct": 619,
+  "execution_accuracy_pct": 59.864603481624755,
+  "order_aware_ex_pct": 60.928433268858804,
+  "valid_sql_pct": 93.81044487427467,
+  "format_pct": 99.90328820116054,
+  "mean_generated_tokens": 42.09090909090909,
+  "generation_tokens_per_second": 19.144208189437784,
+  "duration_s": 2284.97625971,
+  "errors": {
+    "schema_linking": 51,
+    "sqlite_execution": 6,
+    "syntax": 6,
+    "no_sql": 1
+  },
+  "difficulty": {
+    "easy": {
+      "rows": 248,
+      "correct": 202
+    },
+    "medium": {
+      "rows": 446,
+      "correct": 283
+    },
+    "hard": {
+      "rows": 174,
+      "correct": 84
+    },
+    "extra": {
+      "rows": 166,
+      "correct": 50
+    }
+  }
+}

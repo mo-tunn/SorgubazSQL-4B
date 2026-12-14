@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B Mixed SFT NF4 + grounding",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 556,
+  "ex_pct": 36.34,
+  "valid_sql_pct": 84.44,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 405,
+      "ex_pct": 43.88,
+      "valid_sql_pct": 87.32
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 122,
+      "ex_pct": 26.35,
+      "valid_sql_pct": 83.15
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 29,
+      "ex_pct": 20.14,
+      "valid_sql_pct": 70.14
+    }
+  }
+}

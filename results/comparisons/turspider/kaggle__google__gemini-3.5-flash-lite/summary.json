@@ -1,0 +1,71 @@
+{
+  "model": "google/gemini-3.5-flash-lite",
+  "slug": "kaggle__google__gemini-3.5-flash-lite",
+  "generated_at": "2026-12-10T01:17:37.060993+00:00",
+  "protocol": "strict TURSpider dev (1034) | exact row-set EX | DQS_DML off | SQLite 5s/100k",
+  "rows": 1034,
+  "strict_ex_pct": 66.44,
+  "order_aware_ex_pct": 67.89,
+  "valid_sql_pct": 99.32,
+  "format_pct": 100.0,
+  "lenient_ex_pct": 66.44,
+  "lenient_order_aware_pct": 67.89,
+  "lenient_rows_used": 0,
+  "correct": 687,
+  "order_aware": 702,
+  "valid": 1027,
+  "api_failures": 0,
+  "mean_completion_tokens": 49.5,
+  "total_prompt_tokens": 606915,
+  "total_completion_tokens": 51233,
+  "mean_latency_s": 3.3,
+  "p90_latency_s": 3.4543,
+  "errors": {
+    "schema_linking": 7
+  },
+  "difficulty": {
+    "easy": {
+      "rows": 248,
+      "correct": 205,
+      "correct_pct": 82.66,
+      "valid": 247,
+      "order_aware": 205
+    },
+    "medium": {
+      "rows": 446,
+      "correct": 298,
+      "correct_pct": 66.82,
+      "valid": 442,
+      "order_aware": 309
+    },
+    "hard": {
+      "rows": 174,
+      "correct": 100,
+      "correct_pct": 57.47,
+      "valid": 173,
+      "order_aware": 103
+    },
+    "extra": {
+      "rows": 166,
+      "correct": 84,
+      "correct_pct": 50.6,
+      "valid": 165,
+      "order_aware": 85
+    }
+  },
+  "config": {
+    "model": "google/gemini-3.5-flash-lite",
+    "provider": "kaggle",
+    "api_url": "https://mp-staging.kaggle.net/models/openapi/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "reasoning": null,
+    "concurrency": 6,
+    "timeout": 300.0,
+    "retries": 6,
+    "dataset": "dev.json",
+    "dev_sha256": "22bdbd2397d196fd3a209e6f6ae077198ca403d7986ae89debe3c314295a0090",
+    "prompt_sha256": "7a3c81ea3ff0b1a2a4e76050b69d720929684301f9216dd0ae457ae36125f126",
+    "started_at": "2026-12-10T01:07:56.236048+00:00"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "dev": {
+    "all": {
+      "rows": 1034,
+      "baseline": 619,
+      "gold": 611,
+      "sonnet": 597,
+      "gold_gains": 26,
+      "gold_losses": 34,
+      "sonnet_gains": 54,
+      "sonnet_losses": 76,
+      "sonnet_only": 50,
+      "gold_only": 64
+    },
+    "easy": {
+      "rows": 248,
+      "baseline": 202,
+      "gold": 203,
+      "sonnet": 198,
+      "gold_gains": 4,
+      "gold_losses": 3,
+      "sonnet_gains": 4,
+      "sonnet_losses": 8,
+      "sonnet_only": 4,
+      "gold_only": 9
+    },
+    "medium": {
+      "rows": 446,
+      "baseline": 283,
+      "gold": 280,
+      "sonnet": 271,
+      "gold_gains": 9,
+      "gold_losses": 12,
+      "sonnet_gains": 28,
+      "sonnet_losses": 40,
+      "sonnet_only": 26,
+      "gold_only": 35
+    },
+    "hard": {
+      "rows": 174,
+      "baseline": 84,
+      "gold": 77,
+      "sonnet": 76,
+      "gold_gains": 3,
+      "gold_losses": 10,
+      "sonnet_gains": 8,
+      "sonnet_losses": 16,
+      "sonnet_only": 11,
+      "gold_only": 12
+    },
+    "extra": {
+      "rows": 166,
+      "baseline": 50,
+      "gold": 51,
+      "sonnet": 52,
+      "gold_gains": 10,
+      "gold_losses": 9,
+      "sonnet_gains": 14,
+      "sonnet_losses": 12,
+      "sonnet_only": 9,
+      "gold_only": 8
+    }
+  },
+  "holdout": {
+    "all": {
+      "rows": 400,
+      "baseline": 281,
+      "gold": 283,
+      "sonnet": 277,
+      "gold_gains": 9,
+      "gold_losses": 7,
+      "sonnet_gains": 10,
+      "sonnet_losses": 14,
+      "sonnet_only": 7,
+      "gold_only": 13
+    },
+    "hard": {
+      "rows": 148,
+      "baseline": 111,
+      "gold": 112,
+      "sonnet": 111,
+      "gold_gains": 3,
+      "gold_losses": 2,
+      "sonnet_gains": 4,
+      "sonnet_losses": 4,
+      "sonnet_only": 2,
+      "gold_only": 3
+    },
+    "medium": {
+      "rows": 93,
+      "baseline": 56,
+      "gold": 58,
+      "sonnet": 55,
+      "gold_gains": 4,
+      "gold_losses": 2,
+      "sonnet_gains": 4,
+      "sonnet_losses": 5,
+      "sonnet_only": 2,
+      "gold_only": 5
+    },
+    "extra": {
+      "rows": 84,
+      "baseline": 51,
+      "gold": 50,
+      "sonnet": 49,
+      "gold_gains": 2,
+      "gold_losses": 3,
+      "sonnet_gains": 2,
+      "sonnet_losses": 4,
+      "sonnet_only": 3,
+      "gold_only": 4
+    },
+    "easy": {
+      "rows": 75,
+      "baseline": 63,
+      "gold": 63,
+      "sonnet": 62,
+      "gold_gains": 0,
+      "gold_losses": 0,
+      "sonnet_gains": 0,
+      "sonnet_losses": 1,
+      "sonnet_only": 0,
+      "gold_only": 1
+    }
+  }
+}

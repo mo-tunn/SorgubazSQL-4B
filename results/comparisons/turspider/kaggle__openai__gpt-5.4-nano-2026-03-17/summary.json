@@ -1,0 +1,72 @@
+{
+  "model": "openai/gpt-5.4-nano-2026-03-17",
+  "slug": "kaggle__openai__gpt-5.4-nano-2026-03-17",
+  "generated_at": "2026-12-10T00:45:35.876724+00:00",
+  "protocol": "strict TURSpider dev (1034) | exact row-set EX | DQS_DML off | SQLite 5s/100k",
+  "rows": 1034,
+  "strict_ex_pct": 52.42,
+  "order_aware_ex_pct": 53.68,
+  "valid_sql_pct": 92.26,
+  "format_pct": 100.0,
+  "lenient_ex_pct": 52.42,
+  "lenient_order_aware_pct": 53.68,
+  "lenient_rows_used": 0,
+  "correct": 542,
+  "order_aware": 555,
+  "valid": 954,
+  "api_failures": 0,
+  "mean_completion_tokens": 65.6,
+  "total_prompt_tokens": 532382,
+  "total_completion_tokens": 67826,
+  "mean_latency_s": 3.6,
+  "p90_latency_s": 3.9246,
+  "errors": {
+    "schema_linking": 76,
+    "syntax": 4
+  },
+  "difficulty": {
+    "easy": {
+      "rows": 248,
+      "correct": 162,
+      "correct_pct": 65.32,
+      "valid": 217,
+      "order_aware": 162
+    },
+    "medium": {
+      "rows": 446,
+      "correct": 246,
+      "correct_pct": 55.16,
+      "valid": 412,
+      "order_aware": 254
+    },
+    "hard": {
+      "rows": 174,
+      "correct": 73,
+      "correct_pct": 41.95,
+      "valid": 166,
+      "order_aware": 77
+    },
+    "extra": {
+      "rows": 166,
+      "correct": 61,
+      "correct_pct": 36.75,
+      "valid": 159,
+      "order_aware": 62
+    }
+  },
+  "config": {
+    "model": "openai/gpt-5.4-nano-2026-03-17",
+    "provider": "kaggle",
+    "api_url": "https://mp-staging.kaggle.net/models/openapi/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "reasoning": null,
+    "concurrency": 6,
+    "timeout": 300.0,
+    "retries": 6,
+    "dataset": "dev.json",
+    "dev_sha256": "22bdbd2397d196fd3a209e6f6ae077198ca403d7986ae89debe3c314295a0090",
+    "prompt_sha256": "7a3c81ea3ff0b1a2a4e76050b69d720929684301f9216dd0ae457ae36125f126",
+    "started_at": "2026-12-10T00:33:40.104186+00:00"
+  }
+}

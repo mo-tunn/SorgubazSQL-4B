@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B GRPO step 631 NF4",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 411,
+  "ex_pct": 26.86,
+  "valid_sql_pct": 76.86,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 322,
+      "ex_pct": 34.89,
+      "valid_sql_pct": 83.21
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 71,
+      "ex_pct": 15.33,
+      "valid_sql_pct": 66.74
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 18,
+      "ex_pct": 12.5,
+      "valid_sql_pct": 68.75
+    }
+  }
+}

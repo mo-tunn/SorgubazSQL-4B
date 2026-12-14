@@ -1,0 +1,310 @@
+{
+  "initial_grpo_step": 2151,
+  "sft_steps": 800,
+  "adapter_sha256": "978f65d7bcfa56cf858f9f2301d32b1210f1842dbf28594f723f3a37abbbd344",
+  "turspider": {
+    "rows": 1034,
+    "correct": 637,
+    "execution_accuracy_pct": 61.60541586073501,
+    "order_aware_ex_pct": 62.66924564796905,
+    "valid_sql_pct": 95.16441005802707,
+    "format_pct": 99.90328820116054,
+    "mean_generated_tokens": 42.14700193423597,
+    "generation_tokens_per_second": 19.873200905897658,
+    "duration_s": 2205.5349427810006,
+    "errors": {
+      "schema_linking": 45,
+      "syntax": 2,
+      "sqlite_execution": 2,
+      "no_sql": 1
+    },
+    "difficulty": {
+      "easy": {
+        "rows": 248,
+        "correct": 203
+      },
+      "medium": {
+        "rows": 446,
+        "correct": 291
+      },
+      "hard": {
+        "rows": 174,
+        "correct": 85
+      },
+      "extra": {
+        "rows": 166,
+        "correct": 58
+      }
+    }
+  },
+  "birdturk": {
+    "model": "Qwen3.5 4B GRPO 2151 Mixed SFT NF4 + grounding",
+    "status": "complete",
+    "error": null,
+    "rows": 1530,
+    "expected": 1530,
+    "correct": 560,
+    "ex_pct": 36.6,
+    "valid_sql_pct": 85.62,
+    "difficulty": {
+      "basit": {
+        "rows": 923,
+        "expected": 923,
+        "correct": 410,
+        "ex_pct": 44.42,
+        "valid_sql_pct": 88.95
+      },
+      "orta": {
+        "rows": 463,
+        "expected": 463,
+        "correct": 122,
+        "ex_pct": 26.35,
+        "valid_sql_pct": 82.72
+      },
+      "zor": {
+        "rows": 144,
+        "expected": 144,
+        "correct": 28,
+        "ex_pct": 19.44,
+        "valid_sql_pct": 73.61
+      }
+    }
+  },
+  "meets_both_targets": true,
+  "kaggle_output_files": 60,
+  "verified_final_adapter_files": 7,
+  "training": {
+    "train_runtime": 6365.3208,
+    "train_samples_per_second": 0.503,
+    "train_steps_per_second": 0.126,
+    "total_flos": 9.10805324351406e+16,
+    "train_loss": 0.17250447447411715,
+    "epoch": 1.0,
+    "holdout_after_turspider_loss": 0.1365210860967636,
+    "holdout_after_turspider_runtime": 55.4501,
+    "holdout_after_turspider_samples_per_second": 2.308,
+    "holdout_after_turspider_steps_per_second": 1.154,
+    "holdout_after_birdturk_loss": 0.18372952938079834,
+    "holdout_after_birdturk_runtime": 54.6222,
+    "holdout_after_birdturk_samples_per_second": 2.343,
+    "holdout_after_birdturk_steps_per_second": 1.172,
+    "global_step": 800,
+    "train_rows": 3200,
+    "changed_adapter_tensors": 256,
+    "peak_allocated_vram_bytes": 6357682688
+  },
+  "comparisons": {
+    "turspider": {
+      "GRPO 2151": {
+        "all": {
+          "rows": 1034,
+          "reference_correct": 646,
+          "new_correct": 637,
+          "gains": 61,
+          "losses": 70,
+          "delta_pp": -0.8704061895551257,
+          "mcnemar_p": 0.48472021812853056
+        },
+        "easy": {
+          "rows": 248,
+          "reference_correct": 204,
+          "new_correct": 203,
+          "gains": 6,
+          "losses": 7,
+          "delta_pp": -0.4032258064516129,
+          "mcnemar_p": 1
+        },
+        "extra": {
+          "rows": 166,
+          "reference_correct": 61,
+          "new_correct": 58,
+          "gains": 15,
+          "losses": 18,
+          "delta_pp": -1.8072289156626506,
+          "mcnemar_p": 0.7283324808813632
+        },
+        "hard": {
+          "rows": 174,
+          "reference_correct": 88,
+          "new_correct": 85,
+          "gains": 8,
+          "losses": 11,
+          "delta_pp": -1.7241379310344827,
+          "mcnemar_p": 0.6476058959960938
+        },
+        "medium": {
+          "rows": 446,
+          "reference_correct": 293,
+          "new_correct": 291,
+          "gains": 32,
+          "losses": 34,
+          "delta_pp": -0.4484304932735426,
+          "mcnemar_p": 0.9021585000966993
+        }
+      },
+      "Mixed SFT 631": {
+        "all": {
+          "rows": 1034,
+          "reference_correct": 620,
+          "new_correct": 637,
+          "gains": 21,
+          "losses": 4,
+          "delta_pp": 1.644100580270793,
+          "mcnemar_p": 0.0009105205535888672
+        },
+        "easy": {
+          "rows": 248,
+          "reference_correct": 204,
+          "new_correct": 203,
+          "gains": 0,
+          "losses": 1,
+          "delta_pp": -0.4032258064516129,
+          "mcnemar_p": 1
+        },
+        "extra": {
+          "rows": 166,
+          "reference_correct": 55,
+          "new_correct": 58,
+          "gains": 5,
+          "losses": 2,
+          "delta_pp": 1.8072289156626506,
+          "mcnemar_p": 0.453125
+        },
+        "hard": {
+          "rows": 174,
+          "reference_correct": 81,
+          "new_correct": 85,
+          "gains": 4,
+          "losses": 0,
+          "delta_pp": 2.2988505747126435,
+          "mcnemar_p": 0.125
+        },
+        "medium": {
+          "rows": 446,
+          "reference_correct": 280,
+          "new_correct": 291,
+          "gains": 12,
+          "losses": 1,
+          "delta_pp": 2.4663677130044843,
+          "mcnemar_p": 0.00341796875
+        }
+      }
+    },
+    "birdturk": {
+      "GRPO 631 + grounding": {
+        "all": {
+          "rows": 1530,
+          "reference_correct": 483,
+          "new_correct": 560,
+          "gains": 188,
+          "losses": 111,
+          "delta_pp": 5.032679738562091,
+          "mcnemar_p": 9.953844174209329e-06
+        },
+        "basit": {
+          "rows": 923,
+          "reference_correct": 359,
+          "new_correct": 410,
+          "gains": 120,
+          "losses": 69,
+          "delta_pp": 5.52546045503792,
+          "mcnemar_p": 0.0002551001070211591
+        },
+        "orta": {
+          "rows": 463,
+          "reference_correct": 93,
+          "new_correct": 122,
+          "gains": 59,
+          "losses": 30,
+          "delta_pp": 6.263498920086393,
+          "mcnemar_p": 0.0027852689963042145
+        },
+        "zor": {
+          "rows": 144,
+          "reference_correct": 31,
+          "new_correct": 28,
+          "gains": 9,
+          "losses": 12,
+          "delta_pp": -2.0833333333333335,
+          "mcnemar_p": 0.6636238098144531
+        }
+      },
+      "Mixed SFT 631": {
+        "all": {
+          "rows": 1530,
+          "reference_correct": 556,
+          "new_correct": 560,
+          "gains": 27,
+          "losses": 23,
+          "delta_pp": 0.26143790849673204,
+          "mcnemar_p": 0.6718110337653656
+        },
+        "basit": {
+          "rows": 923,
+          "reference_correct": 405,
+          "new_correct": 410,
+          "gains": 20,
+          "losses": 15,
+          "delta_pp": 0.5417118093174431,
+          "mcnemar_p": 0.49955983320251107
+        },
+        "orta": {
+          "rows": 463,
+          "reference_correct": 122,
+          "new_correct": 122,
+          "gains": 6,
+          "losses": 6,
+          "delta_pp": 0.0,
+          "mcnemar_p": 1
+        },
+        "zor": {
+          "rows": 144,
+          "reference_correct": 29,
+          "new_correct": 28,
+          "gains": 1,
+          "losses": 2,
+          "delta_pp": -0.6944444444444444,
+          "mcnemar_p": 1
+        }
+      },
+      "BIRDTurk SFT 631": {
+        "all": {
+          "rows": 1530,
+          "reference_correct": 603,
+          "new_correct": 560,
+          "gains": 83,
+          "losses": 126,
+          "delta_pp": -2.810457516339869,
+          "mcnemar_p": 0.003568934824523129
+        },
+        "basit": {
+          "rows": 923,
+          "reference_correct": 428,
+          "new_correct": 410,
+          "gains": 56,
+          "losses": 74,
+          "delta_pp": -1.9501625135427951,
+          "mcnemar_p": 0.13565556515200133
+        },
+        "orta": {
+          "rows": 463,
+          "reference_correct": 138,
+          "new_correct": 122,
+          "gains": 22,
+          "losses": 38,
+          "delta_pp": -3.4557235421166306,
+          "mcnemar_p": 0.051893895928921435
+        },
+        "zor": {
+          "rows": 144,
+          "reference_correct": 37,
+          "new_correct": 28,
+          "gains": 5,
+          "losses": 14,
+          "delta_pp": -6.25,
+          "mcnemar_p": 0.063568115234375
+        }
+      }
+    }
+  }
+}

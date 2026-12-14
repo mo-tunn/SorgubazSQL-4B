@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B GRPO step 631 NF4 + grounding",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 483,
+  "ex_pct": 31.57,
+  "valid_sql_pct": 80.33,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 359,
+      "ex_pct": 38.89,
+      "valid_sql_pct": 85.92
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 93,
+      "ex_pct": 20.09,
+      "valid_sql_pct": 73.65
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 31,
+      "ex_pct": 21.53,
+      "valid_sql_pct": 65.97
+    }
+  }
+}

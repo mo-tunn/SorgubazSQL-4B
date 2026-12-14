@@ -1,0 +1,33 @@
+{
+  "model": "ibm/granite-4.0-h-small",
+  "status": "partial",
+  "error": "HTTP 403: { \"code\": \"\", \"message\": \"The max estimated cost of operation ($0.0026896) exceeds your available quota (based on max_output_tokens). Set max_output_tokens in your request to lower the reservation, or try again later.\", \"param\": \"\", \"type\": \"permission_error\" }",
+  "rows": 1527,
+  "expected": 1530,
+  "correct": 28,
+  "ex_pct": 1.83,
+  "valid_sql_pct": 14.21,
+  "difficulty": {
+    "basit": {
+      "rows": 922,
+      "expected": 923,
+      "correct": 24,
+      "ex_pct": 2.6,
+      "valid_sql_pct": 17.35
+    },
+    "orta": {
+      "rows": 461,
+      "expected": 463,
+      "correct": 3,
+      "ex_pct": 0.65,
+      "valid_sql_pct": 9.76
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 1,
+      "ex_pct": 0.69,
+      "valid_sql_pct": 8.33
+    }
+  }
+}

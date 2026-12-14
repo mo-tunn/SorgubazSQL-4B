@@ -1,0 +1,38 @@
+{
+  "checkpoint_step": 631,
+  "all": {
+    "rows": 1034,
+    "sft_correct": 619,
+    "grpo_correct": 635,
+    "gains": 59,
+    "losses": 43
+  },
+  "easy": {
+    "rows": 248,
+    "sft_correct": 202,
+    "grpo_correct": 206,
+    "gains": 6,
+    "losses": 2
+  },
+  "medium": {
+    "rows": 446,
+    "sft_correct": 283,
+    "grpo_correct": 281,
+    "gains": 30,
+    "losses": 32
+  },
+  "hard": {
+    "rows": 174,
+    "sft_correct": 84,
+    "grpo_correct": 90,
+    "gains": 9,
+    "losses": 3
+  },
+  "extra": {
+    "rows": 166,
+    "sft_correct": 50,
+    "grpo_correct": 58,
+    "gains": 14,
+    "losses": 6
+  }
+}

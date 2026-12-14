@@ -1,0 +1,36 @@
+{
+  "initial_checkpoint": "/tmp/grpo2151-plan/adapter",
+  "adapter_initialization": "GRPO step 2151",
+  "arm": null,
+  "context_tokens": 5632,
+  "teacher_targets_used": 0,
+  "model": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "nf4": {
+    "linear4bit_modules": 346,
+    "storage_dtypes": {
+      "torch.uint8": 346
+    },
+    "initial_kernel_compute_dtypes": {
+      "torch.float16": 346
+    },
+    "packed_weight_bytes": 1949171712,
+    "quantized_logical_elements": 3898343424
+  },
+  "fp32_safety_path": true,
+  "dataset_manifest_sha256": "aaaa0618cf95c74e407746075cc15d27c70e2f5b1bfc8bc99a39a501d3dca256",
+  "prompt_sha256": "7a3c81ea3ff0b1a2a4e76050b69d720929684301f9216dd0ae457ae36125f126",
+  "epoch": 1,
+  "train_rows": 3200,
+  "dev_rows_for_training": 0,
+  "seed": 42,
+  "learning_rate": 8e-06,
+  "gradient_accumulation": 2,
+  "world_size": 2,
+  "effective_batch_size": 4,
+  "batch_size": 1,
+  "loss": "assistant SQL and EOS only",
+  "new_optimizer": "adamw_8bit",
+  "bird_plan_sha256": "16a0302d6a25014856c538b9bb664eaa724f233a60396bccea532f2469044d03",
+  "holdout_rows": 256
+}

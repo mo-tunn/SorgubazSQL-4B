@@ -1,0 +1,33 @@
+{
+  "model": "Qwen3.5 4B GRPO 2151 Mixed SFT NF4 + grounding",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 560,
+  "ex_pct": 36.6,
+  "valid_sql_pct": 85.62,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 410,
+      "ex_pct": 44.42,
+      "valid_sql_pct": 88.95
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 122,
+      "ex_pct": 26.35,
+      "valid_sql_pct": 82.72
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 28,
+      "ex_pct": 19.44,
+      "valid_sql_pct": 73.61
+    }
+  }
+}

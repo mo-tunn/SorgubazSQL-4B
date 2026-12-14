@@ -1,0 +1,33 @@
+{
+  "model": "google/gemini-3.5-flash-lite",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 817,
+  "ex_pct": 53.4,
+  "valid_sql_pct": 96.93,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 547,
+      "ex_pct": 59.26,
+      "valid_sql_pct": 97.94
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 208,
+      "ex_pct": 44.92,
+      "valid_sql_pct": 95.46
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 62,
+      "ex_pct": 43.06,
+      "valid_sql_pct": 95.14
+    }
+  }
+}

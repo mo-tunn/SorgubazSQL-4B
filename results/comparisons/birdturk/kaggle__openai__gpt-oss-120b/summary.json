@@ -1,0 +1,33 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 624,
+  "ex_pct": 40.78,
+  "valid_sql_pct": 93.92,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 438,
+      "ex_pct": 47.45,
+      "valid_sql_pct": 96.1
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 145,
+      "ex_pct": 31.32,
+      "valid_sql_pct": 92.01
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 41,
+      "ex_pct": 28.47,
+      "valid_sql_pct": 86.11
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model": "google/gemini-3-flash-preview",
+  "status": "partial",
+  "error": "HTTP 403: { \"code\": \"\", \"message\": \"The max estimated cost of operation ($0.0035855) exceeds your available quota (based on max_output_tokens). Set max_output_tokens in your request to lower the reservation, or try again later.\", \"param\": \"\", \"type\": \"permission_error\" }",
+  "rows": 1234,
+  "expected": 1530,
+  "correct": 486,
+  "ex_pct": 39.38,
+  "valid_sql_pct": 49.92,
+  "difficulty": {
+    "basit": {
+      "rows": 759,
+      "expected": 923,
+      "correct": 405,
+      "ex_pct": 53.36,
+      "valid_sql_pct": 66.53
+    },
+    "orta": {
+      "rows": 354,
+      "expected": 463,
+      "correct": 70,
+      "ex_pct": 19.77,
+      "valid_sql_pct": 26.55
+    },
+    "zor": {
+      "rows": 121,
+      "expected": 144,
+      "correct": 11,
+      "ex_pct": 9.09,
+      "valid_sql_pct": 14.05
+    }
+  }
+}

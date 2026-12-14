@@ -1,0 +1,33 @@
+{
+  "model": "Hati Glint SQL 9B NF4",
+  "status": "complete",
+  "error": null,
+  "rows": 1530,
+  "expected": 1530,
+  "correct": 528,
+  "ex_pct": 34.51,
+  "valid_sql_pct": 84.77,
+  "difficulty": {
+    "basit": {
+      "rows": 923,
+      "expected": 923,
+      "correct": 374,
+      "ex_pct": 40.52,
+      "valid_sql_pct": 89.49
+    },
+    "orta": {
+      "rows": 463,
+      "expected": 463,
+      "correct": 117,
+      "ex_pct": 25.27,
+      "valid_sql_pct": 79.27
+    },
+    "zor": {
+      "rows": 144,
+      "expected": 144,
+      "correct": 37,
+      "ex_pct": 25.69,
+      "valid_sql_pct": 72.22
+    }
+  }
+}

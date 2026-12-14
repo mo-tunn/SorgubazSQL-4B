@@ -1,0 +1,62 @@
+{
+  "rows": 1034,
+  "counts": {
+    "valid": 615,
+    "strict_ex": 388,
+    "order_aware_ex": 397
+  },
+  "difficulty": {
+    "easy": 248,
+    "medium": 446,
+    "hard": 174,
+    "extra": 166
+  },
+  "dqs_dml": false,
+  "strict_ex_pct": 37.524177949709866,
+  "order_aware_ex_pct": 38.39458413926499,
+  "prompt_sha256": "7a3c81ea3ff0b1a2a4e76050b69d720929684301f9216dd0ae457ae36125f126",
+  "dataset_manifest_sha256": "aaaa0618cf95c74e407746075cc15d27c70e2f5b1bfc8bc99a39a501d3dca256",
+  "weight_revision": "7444e95d3b1ed5b37ff6fbc8ac50fe4b7db3d4c0",
+  "gpu_layers": 25,
+  "completion_tokens": 42552,
+  "inference_s": 506.9100554001052,
+  "config": {
+    "checkpoint": "enescobann/qwen3.5-0.8b-text2sql-tr",
+    "checkpoint_revision": "0f447c0a0c3a5c56084234f9a58136eef1fb8379",
+    "gguf_repository": "enescobann/qwen3.5-0.8b-text2sql-tr-GGUF",
+    "gguf_revision": "7444e95d3b1ed5b37ff6fbc8ac50fe4b7db3d4c0",
+    "quantization": "Q8_0",
+    "model": "models/enescobann-v1-qwen3.5-0.8b-text2sql-tr-Q8_0.gguf",
+    "model_sha256": "583eb5675161a6c6ac194a159e281034abde4d83143a9dbd1e758e56e9b81a51",
+    "runtime": "runtime/llama-b13046-cuda-12.4/llama-server.exe",
+    "llama_build": "b13046",
+    "llama_commit": "90cbf22e99562f00938dfbc679994686301a49ed",
+    "backend": "CUDA0",
+    "host": "127.0.0.1",
+    "port": 18083,
+    "alias": "enescobann-v1-q8",
+    "context": 5632,
+    "gpu_layers": 25,
+    "batch": 512,
+    "ubatch": 64,
+    "threads": 8,
+    "flash_attention": "on",
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0",
+    "parallel": 1,
+    "reasoning": "off",
+    "generation": {
+      "temperature": 0,
+      "top_p": 1.0,
+      "n": 1,
+      "max_tokens": 512,
+      "seed": 42,
+      "stream": false,
+      "cache_prompt": false,
+      "reasoning_format": "none",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  }
+}

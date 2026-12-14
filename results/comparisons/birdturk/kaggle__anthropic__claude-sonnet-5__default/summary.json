@@ -1,0 +1,33 @@
+{
+  "model": "anthropic/claude-sonnet-5@default",
+  "status": "partial",
+  "error": "HTTP 403: { \"code\": \"\", \"message\": \"The max estimated cost of operation ($0.012276) exceeds your available quota (based on max_output_tokens). Set max_output_tokens in your request to lower the reservation, or try again later.\", \"param\": \"\", \"type\": \"permission_error\" }",
+  "rows": 1267,
+  "expected": 1530,
+  "correct": 760,
+  "ex_pct": 59.98,
+  "valid_sql_pct": 97.87,
+  "difficulty": {
+    "basit": {
+      "rows": 766,
+      "expected": 923,
+      "correct": 503,
+      "ex_pct": 65.67,
+      "valid_sql_pct": 98.56
+    },
+    "orta": {
+      "rows": 375,
+      "expected": 463,
+      "correct": 194,
+      "ex_pct": 51.73,
+      "valid_sql_pct": 97.87
+    },
+    "zor": {
+      "rows": 126,
+      "expected": 144,
+      "correct": 63,
+      "ex_pct": 50.0,
+      "valid_sql_pct": 93.65
+    }
+  }
+}
